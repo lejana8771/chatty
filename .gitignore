@@ -1,0 +1,7 @@
+.idea
+*iml
+target
+GreetBot
+.DS_Store
+.vscode
+.env
